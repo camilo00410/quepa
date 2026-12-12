@@ -350,8 +350,8 @@ h1 em,h2 em{font-style:normal;color:var(--muted)}
 .tm figcaption b{font-size:20px;font-weight:600;letter-spacing:-.02em;color:#fff}
 .tm figcaption span{font-size:14px;color:#C9C8C0}
 .tm.c{transform:translate(-50%,-50%);z-index:3;cursor:default;box-shadow:0 0 0 1px rgba(212,245,66,.25),0 40px 80px -30px rgba(0,0,0,.9)}
-.tm.l{transform:translate(calc(-50% - clamp(220px,30vw,340px)),-50%) rotateY(28deg) scale(.82);opacity:.38;filter:saturate(.6);z-index:2}
-.tm.r{transform:translate(calc(-50% + clamp(220px,30vw,340px)),-50%) rotateY(-28deg) scale(.82);opacity:.38;filter:saturate(.6);z-index:2}
+.tm.l{transform:translate(calc(-50% - clamp(220px,30vw,340px)),-50%) rotateY(10deg) scale(.84);opacity:.38;filter:saturate(.6);z-index:2}
+.tm.r{transform:translate(calc(-50% + clamp(220px,30vw,340px)),-50%) rotateY(-10deg) scale(.84);opacity:.38;filter:saturate(.6);z-index:2}
 .tm.h{transform:translate(-50%,-50%) scale(.6);opacity:0;z-index:1}
 .tm-nav{position:absolute;top:50%;z-index:4;width:44px;height:44px;margin-top:-22px;border-radius:50%;border:0;display:grid;place-items:center;background:rgba(255,255,255,.16);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer;transition:background .2s}
 .tm-nav:hover{background:rgba(212,245,66,.9);color:var(--ink)}
@@ -359,7 +359,7 @@ h1 em,h2 em{font-style:normal;color:var(--muted)}
 .tm-nav svg{width:20px;height:20px}
 .tm-nav.prev{left:calc(50% - clamp(115px,13vw,160px) + 14px)}
 .tm-nav.next{right:calc(50% - clamp(115px,13vw,160px) + 14px)}
-@media (max-width:700px){.tm.l{transform:translate(calc(-50% - 150px),-50%) rotateY(28deg) scale(.78)}.tm.r{transform:translate(calc(-50% + 150px),-50%) rotateY(-28deg) scale(.78)}.tm{width:220px}.tm-nav{display:none}.team{height:360px;touch-action:pan-y}}
+@media (max-width:700px){.tm.l{transform:translate(calc(-50% - 150px),-50%) rotateY(10deg) scale(.8)}.tm.r{transform:translate(calc(-50% + 150px),-50%) rotateY(-10deg) scale(.8)}.tm{width:220px}.tm-nav{display:none}.team{height:360px;touch-action:pan-y}}
 .convo{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}
 .convo-panel{display:none;background:#151513;border:1px solid #262624;border-radius:var(--r);padding:20px;min-height:520px;grid-template-rows:auto 1fr auto;gap:14px}
 .convo-panel.on{display:grid}
@@ -1033,9 +1033,10 @@ footer{padding:0 0 20px}
     <div class="sec-head center"><span class="chip"><span class="dot"></span>Equipo</span><h2>Las personas que <em>dejan a Quepa funcionando</em></h2></div>
     <div class="team" aria-roledescription="carrusel" aria-label="Equipo de Quepa">
       <div class="team-track">
-        <figure class="tm"><img src="img/equipo-daniel.jpg" alt="Daniel Peña" width="582" height="728" loading="lazy"><figcaption><b>Daniel Peña</b><span>Cofundador y CEO</span></figcaption></figure>
-        <figure class="tm"><img src="img/equipo-camilo.jpg" alt="Camilo Loaiza" width="662" height="827" loading="lazy"><figcaption><b>Camilo Loaiza</b><span>Cofundador y CTO</span></figcaption></figure>
-        <figure class="tm"><img src="img/equipo-sebastian.jpg" alt="Sebastián Borda" width="448" height="560" loading="lazy"><figcaption><b>Sebastián Borda</b><span>Socio y director creativo</span></figcaption></figure>
+        <figure class="tm"><img src="img/equipo-daniel.jpg" alt="Daniel Peña" width="800" height="1000" loading="lazy"><figcaption><b>Daniel Peña</b><span>Cofundador y CEO</span></figcaption></figure>
+        <figure class="tm"><img src="img/equipo-camilo.jpg" alt="Camilo Loaiza" width="800" height="1000" loading="lazy"><figcaption><b>Camilo Loaiza</b><span>Cofundador y CTO</span></figcaption></figure>
+        <figure class="tm"><img src="img/equipo-sebastian.jpg" alt="Sebastián Borda" width="800" height="1000" loading="lazy"><figcaption><b>Sebastián Borda</b><span>Socio y director creativo</span></figcaption></figure>
+        <figure class="tm"><img src="img/equipo-jennifer.jpg" alt="Jennifer Salgado" width="800" height="1000" loading="lazy"><figcaption><b>Jennifer Salgado</b><span>Directora comercial</span></figcaption></figure>
       </div>
       <button class="tm-nav prev" type="button" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
       <button class="tm-nav next" type="button" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
